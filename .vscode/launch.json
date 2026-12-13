@@ -1,17 +1,12 @@
 {
-    // Use IntelliSense to learn about possible attributes.
-    // Hover to view descriptions of existing attributes.
-    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
-        
         {
             "type": "pwa-chrome",
             "request": "launch",
-            "name": "Launch Vivaldi against localhost",
-            "url": "http://localhost:8080",
-            "runtimeExecutable": "${env:LOCALAPPDATA}\\Vivaldi\\Application\\vivaldi.exe",
-            "webRoot": "${workspaceFolder}"
+            "name": "Launch Vivaldi (index.html)",
+            "file": "${workspaceFolder}/Portfolio pages/index.html",
+            "runtimeExecutable": "${env:LOCALAPPDATA}\\Vivaldi\\Application\\vivaldi.exe"
         }
     ]
 }
