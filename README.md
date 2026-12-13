@@ -1,6 +1,6 @@
 # UX-220--Assignment-3
 
-The static portfolio uses a compiled Tailwind CSS stylesheet.
+My tailwind Portfolio
 
 From the repository root:
 
