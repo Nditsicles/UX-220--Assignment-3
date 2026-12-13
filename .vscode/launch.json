@@ -5,7 +5,7 @@
             "type": "pwa-chrome",
             "request": "launch",
             "name": "Launch Vivaldi (index.html)",
-            "file": "${workspaceFolder}/Portfolio pages/index.html",
+            "file": "${workspaceFolder}/index.html",
             "runtimeExecutable": "${env:LOCALAPPDATA}\\Vivaldi\\Application\\vivaldi.exe"
         }
     ]
